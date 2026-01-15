@@ -1,0 +1,8 @@
+C:\bootcamp\Curso de netcore\bin\Debug\Curso de netcore.exe.config
+C:\bootcamp\Curso de netcore\bin\Debug\Curso de netcore.exe
+C:\bootcamp\Curso de netcore\bin\Debug\Curso de netcore.pdb
+C:\bootcamp\Curso de netcore\obj\Debug\Curso de netcore.csproj.AssemblyReference.cache
+C:\bootcamp\Curso de netcore\obj\Debug\Curso de netcore.csproj.CoreCompileInputs.cache
+C:\bootcamp\Curso de netcore\obj\Debug\Curso de netcore.exe
+C:\bootcamp\Curso de netcore\obj\Debug\Curso de netcore.pdb
+C:\bootcamp\Curso de netcore\obj\Debug\Curso de netcore.exe.config
